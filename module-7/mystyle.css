@@ -1,0 +1,11 @@
+.whitecircle {
+    -fx-fill: white;
+    -fx-stroke: black;
+    -fx-stroke-width: 2;
+}
+
+#coloredcircle {
+    -fx-fill: red;
+    -fx-stroke: green;
+    -fx-stroke-width: 2;
+}
